@@ -5,11 +5,10 @@ oauth/token
 POST
 
 ### FORM_PARAMS (in body)
-client_id     = 2    ,<br/>
-grant_type    = password  ,<br/>
-username      (required|string),<br/>
-password      (required|string),<br/>
-scope         = * ,<br/>
+grant_type = client_credentials<br/>
+client_id = client-id<br/>
+client_secret = client-secret<br/>
+scope = your-scope<br/>
 
 ### Success
 returns updated doctor proffesional data
