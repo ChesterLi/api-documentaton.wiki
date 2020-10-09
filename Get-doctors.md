@@ -10,17 +10,6 @@ api/doctors
 GET
 
 ### Parametrs
- hasReviews =  true - returns doctors with reviews<br/>
- is_active = 1, returns only active doctors<br/>
- qualification = array of qualifications ids, or int - returns doctors with requested qualifications <br/>
- medcenter = int - returns doctors for requested medcenter<br/>
- illnesses = array of illnesses ids - returns doctors for requested medcenter<br/>
- district = int - returns doctors by district <br/>
-skills = array of skills ids - returns doctors for requested skills<br/>
-city = int - returns doctors for requested city<br/>
-user = int - returns doctor for requested user<br/>
-skills = array of skills ids - returns doctors for requested skills<br/> 
-withMedcenters = 1 - Returns doctor with medcenters<br/>
 
 | Key             | Type          | Description                                                                       |
 | ----------------|:-------------:| ---------------------------------------------------------------------------------:|
